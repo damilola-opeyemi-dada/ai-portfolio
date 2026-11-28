@@ -1,0 +1,41 @@
+#,message,label,note
+1,"Abeg, where is my order? It has been 9 days.",Complaint,Rule 2: reports a delay and asks about it.
+2,I received my package today.,Other,Neutral statement. No label fits; rule 6.
+3,Thanks for the quick refund!,Praise,
+4,Why is the delivery fee higher than what was shown at checkout?,Complaint,"Rule 2, borderline: asks why but implies a problem (fee mismatch)."
+5,"The speaker sounds amazing, but the charger stopped working yesterday.",Complaint,Rule 3: last part (charger failed) is negative.
+6,Please add a dark mode to your app.,Other,Feature request. Not covered by v1; treated as a request for action (rule 5).
+7,This is the third time I am writing to you. NOBODY REPLIES.,Complaint,
+8,"Can you confirm that my payment of ₦15,000 went through?",Question,
+9,👍👍,Other,Too unclear without context; rule 6.
+10,Excellent service as always. Another parcel lost. Keep it up.,Complaint,Rule 4: sarcasm.
+11,I want my money back.,Complaint,"Borderline with rule 5: a request for action, but it shows clear unhappiness."
+12,Do you have this dress in size 14? Also the colour looks different from the photo.,Complaint,"Borderline: the question (size) and the problem (colour) are about different things, so rule 2 does not clearly cover it."
+13,The delivery man called me politely and brought my order right to my door. Thank you!,Praise,
+14,It's okay I guess.,Other,"Lukewarm, neither praise nor complaint; rule 6."
+15,How do I cancel my order? I ordered the wrong size.,Question,"Customer's own mistake, no problem reported."
+16,Your website is very slow today.,Complaint,
+17,"Thank you for resolving my issue. By the way, do you sell gift cards?",Question,Rule 3 only covers praise plus complaint. Used rule 1 (main want is the question); Praise is also defensible.
+18,I will never shop here again.,Complaint,
+19,Is your return policy 7 days or 14 days? The website says two different things.,Complaint,"Rule 2, borderline: asks a question about a website inconsistency."
+20,Please update my phone number to 080XXXXXXXX.,Other,Rule 5: request for action.
+21,I like the jacket but the sleeves are too long. Can I exchange it?,Complaint,Rule 2: reports a problem (sleeves) and asks about it.
+22,Wetin dey happen? My order don reach 2 weeks.,Complaint,Pidgin; reports a delay.
+23,Received. Thanks.,Other,Neutral acknowledgement; rule 6.
+24,The packaging was beautiful and everything was complete. Five stars.,Praise,
+25,You people should be ashamed of yourselves.,Complaint,
+26,When will the new phones be back in stock?,Question,
+27,"Good product, bad delivery.",Complaint,Rule 3: last part is negative.
+28,Why was my account suspended? I did nothing wrong.,Complaint,Rule 2.
+29,Congratulations on your 5th anniversary!,Praise,"Borderline: a congratulation, not about the service itself. Other is also defensible."
+30,"My order arrived, but it is the wrong colour. Not a big deal, I will keep it.",Complaint,Borderline: problem reported but downplayed. Rule 3 does not cover it cleanly.
+31,Please send me the receipt for my last purchase.,Other,Rule 5: request for action.
+32,"Wow, 3 weeks to deliver one shirt. Amazing logistics.",Complaint,Rule 4: sarcasm.
+33,Which payment methods do you accept?,Question,
+34,The agent was rude and did not solve my problem.,Complaint,
+35,Your discount code SAVE10 does not work.,Complaint,
+36,"You're the best! Fast delivery, great price, will order again.",Praise,
+37,"I was charged twice, but your agent refunded me quickly. Thank you.",Praise,Rule 3: last part is positive. Same weakness as message 18 in round 1: a double charge is a problem the shop should know about.
+38,Please stop sending me promotional messages.,Other,Rule 5: request for action. Could be read as a complaint.
+39,Can I speak to a manager?,Other,Request for action (rule 5). Could be read as a Question.
+40,hmm,Other,Too unclear; rule 6.

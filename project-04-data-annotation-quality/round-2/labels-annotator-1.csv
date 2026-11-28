@@ -1,0 +1,41 @@
+#,message,label,note
+1,"Abeg, where is my order? It has been 9 days.",Complaint,Rule 2 Report a delay and ask about it
+2,I received my package today.,Other,"Rule 6, Normal statement"
+3,Thanks for the quick refund!,Praise,
+4,Why is the delivery fee higher than what was shown at checkout?,Complaint,Asking why the fee was mismatch
+5,"The speaker sounds amazing, but the charger stopped working yesterday.",Complaint,Complain about how the charger stopped working
+6,Please add a dark mode to your app.,Other,"Rule 5, Future request about the app"
+7,This is the third time I am writing to you. NOBODY REPLIES.,Complaint,
+8,"Can you confirm that my payment of ₦15,000 went through?",Question,
+9,👍👍,Other,Rule 6. The message is unclear
+10,Excellent service as always. Another parcel lost. Keep it up.,Complaint,"Rule 4, Sarcasm"
+11,I want my money back.,Complaint,"Rule 5, Unhappy, request for action"
+12,Do you have this dress in size 14? Also the colour looks different from the photo.,Complaint,Asking question about size and stating problem with the colour
+13,The delivery man called me politely and brought my order right to my door. Thank you!,Praise,
+14,It's okay I guess.,Other,"Rule 6, Neither praise or complaint"
+15,How do I cancel my order? I ordered the wrong size.,Question,Customer made mistake
+16,Your website is very slow today.,Complaint,
+17,"Thank you for resolving my issue. By the way, do you sell gift cards?",Praise,Apprecaiting for problem solved and asking questions.
+18,I will never shop here again.,Complaint,
+19,Is your return policy 7 days or 14 days? The website says two different things.,Complaint,Rule 2. Asking question about the website
+20,Please update my phone number to 080XXXXXXXX.,Other,"Rule 5, Request for action"
+21,I like the jacket but the sleeves are too long. Can I exchange it?,Complaint,Rule 2. Reported a problem about the sleeves
+22,Wetin dey happen? My order don reach 2 weeks.,Complaint,Reporting a delay about his order
+23,Received. Thanks.,Praise,
+24,The packaging was beautiful and everything was complete. Five stars.,Praise,
+25,You people should be ashamed of yourselves.,Complaint,Not Satisfied
+26,When will the new phones be back in stock?,Question,
+27,"Good product, bad delivery.",Complaint,"Rule 3, last message was negative"
+28,Why was my account suspended? I did nothing wrong.,Complaint,Rule 2
+29,Congratulations on your 5th anniversary!,Praise,
+30,"My order arrived, but it is the wrong colour. Not a big deal, I will keep it.",Complaint,"Rule 3, Problem reported but downplayed"
+31,Please send me the receipt for my last purchase.,Other,"Rule 5, Request for action"
+32,"Wow, 3 weeks to deliver one shirt. Amazing logistics.",Complaint,"Rule 4, Sarcasm"
+33,Which payment methods do you accept?,Question,
+34,The agent was rude and did not solve my problem.,Complaint,
+35,Your discount code SAVE10 does not work.,Complaint,
+36,"You're the best! Fast delivery, great price, will order again.",Praise,
+37,"I was charged twice, but your agent refunded me quickly. Thank you.",Praise,"Rule 3, Last part was positive"
+38,Please stop sending me promotional messages.,Other,"Rule 5, Request for action, could also be a complaint"
+39,Can I speak to a manager?,Other,"Rule 5, Request for action, could also be a complaint"
+40,hmm,Other,"Rule 6, Unclear."
