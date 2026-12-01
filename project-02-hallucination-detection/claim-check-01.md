@@ -1,5 +1,7 @@
 # Claim Check 1 (synthetic examples, written for practice)
 
+Revised 1 December 2026: see the Revision section at the end. The original checks below are kept unchanged.
+
 ## Method
 I split each response into single claims, checked each claim against a reliable source, and labelled it Supported, Contradicted or Cannot verify. I did not label anything Supported from memory alone.
 
@@ -66,3 +68,20 @@ The most important lesson is that one false statement can undermine an otherwise
 The false claims were written in the same confident tone as the true ones, so they could not be spotted by style. Some were near misses. In Response 2, the 1986 Nobel Prize in Literature did go to a Nigerian writer, but to Wole Soyinka, not Chinua Achebe.
 
 I also corrected one of my own labels. For Response 1, I first searched only the official History page for the World's Fair wording, did not find it, and labelled the claim Cannot verify. When I looked at another page on the same official site, the Universal Exhibition page, it confirmed the claim, so I changed the label to Supported. This taught me that Cannot verify only describes where I looked, and that I should check more than one page before using it.
+
+## Revision (1 December 2026)
+
+**Results by label.** The original "Hallucinated claims" lines add Contradicted and Cannot verify together. In this file there are no Cannot verify claims left, so the counts are the same, but the columns are now separate.
+
+| Response | Claims | Supported | Contradicted | Cannot verify |
+|---|---|---|---|---|
+| 1. Eiffel Tower | 4 | 3 | 1 | 0 |
+| 2. Chinua Achebe | 4 | 3 | 1 | 0 |
+| 3. Boiling water | 2 | 1 | 1 | 0 |
+| 4. Mount Kilimanjaro | 3 | 3 | 0 | 0 |
+
+**Stronger sources for Response 3, claim 2.** The original source was a Pew Research survey about what Americans know about science. It does explain the effect, but a science source is better evidence for a science claim. I added two:
+- [Britannica - When does water boil?](https://britannica.com/question/When-does-water-boil). It says that at higher altitudes atmospheric pressure is lower, so water boils at a lower temperature. Checked 1 December 2026.
+- [Lumen Learning, Introduction to Chemistry - Boiling Point](https://courses.lumenlearning.com/umes-cheminter/chapter/boiling-point/). It gives the boiling point at the top of Mount Everest as only about 70 degrees Celsius. Checked 1 December 2026.
+
+The label stays Contradicted. The Britannica page supports the general principle, and the Lumen page supports the Everest figure specifically.

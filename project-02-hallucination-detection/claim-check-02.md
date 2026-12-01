@@ -1,5 +1,7 @@
 # Claim Check 2 (synthetic examples, written for practice)
 
+Revised 1 December 2026: see the Revision section at the end. The original checks below are kept unchanged.
+
 ## Method
 I split each response into single claims, checked each claim against reliable sources, and labelled it Supported, Contradicted or Cannot verify. I did not label anything Supported from memory alone. A claim I could not find evidence for is labelled Cannot verify, not Contradicted, and I wrote down what I searched.
 
@@ -51,3 +53,22 @@ I also noticed that specific names, percentages and dates can make an AI respons
 Overall, I learned that Contradicted and Cannot verify are different findings. A contradicted claim has evidence against it, while an unverifiable claim has not been sufficiently established. Both deserve attention during evaluation, but they should not be treated as the same thing.
 
 A Contradicted claim is easier to act on, because I have evidence that it is wrong. A Cannot verify claim can be riskier in another way: it can look credible, and a reader may trust it without knowing that nobody has confirmed it. Claims 3, 4 and 5 in Response 1 all depend on the same study, so one unverifiable study produced three Cannot verify claims. The count of 3 of 5 may overstate how many separate problems there are.
+
+## Revision (1 December 2026)
+
+**Results by label, with dependent claims grouped.** The original lines add Contradicted and Cannot verify together under "Hallucinated claims". Here they are separate.
+
+| Response | Claims | Supported | Contradicted | Cannot verify | Separate problems |
+|---|---|---|---|---|---|
+| 1. Nigeria and an invented study | 5 | 2 | 0 | 3 | 1 (claims 3, 4 and 5 depend on one study) |
+| 2. The Great Wall | 2 | 1 | 1 | 0 | 1 |
+| 3. Python | 3 | 3 | 0 | 0 | 0 |
+
+**Claim-splitting rule:** One fact is one claim. When several claims depend on the same source or event, I label them separately but count them as one dependent group.
+
+**Stronger sources.** The original sources were a 2008 country profile hosted on a military website (Response 1) and a cultural site (Response 2). Both give the right facts, but an encyclopedia or an official source is stronger. I added second sources, and kept the originals.
+- Response 1, claim 1 (capital moved in 1991): [Britannica - Nigeria summary](https://www.britannica.com/summary/Nigeria) says the capital was moved from Lagos to Abuja in 1991, and [Britannica Kids - Abuja](https://kids.britannica.com/students/article/Abuja/272690) says Abuja officially became the capital in 1991. Checked 1 December 2026.
+- Response 1, claim 2 (independence in 1960): [Britannica - Independent Nigeria](https://www.britannica.com/place/Nigeria/Independent-Nigeria) says Nigeria was granted independence on 1 October 1960. Checked 1 December 2026.
+- Response 2, claim 2 (more than 2,000 years old): [Britannica - Great Wall of China](https://britannica.com/topic/Great-Wall-of-China/Introduction) says large parts of the fortification system date from the 7th to the 4th century BCE. Checked 1 December 2026.
+
+**Borderline label, Response 3, claim 3:** I kept Supported. The Python FAQ ties the name to the BBC series Monty Python's Flying Circus, and the series was made by the comedy group. But the source does not say "named after the group" in those words, so I record this as a borderline call.
