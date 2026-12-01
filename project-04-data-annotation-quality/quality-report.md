@@ -57,3 +57,8 @@ I have not applied these changes. Version 2 needs a new round with new messages 
 - The 20 messages and the first draft of the guidelines were drafted with AI help. I applied the guidelines and labelled the messages myself.
 - All messages are synthetic. No real customer data was used.
 - One second annotator, one round, 20 messages, so the agreement score is only a first signal.
+
+## Revision (1 December 2026)
+- **Cohen's kappa for round 1: 1.00.** Both annotators gave the same label on all 20 messages, and the label counts were identical (Complaint 8, Question 4, Praise 4, Other 4). With perfect agreement kappa is 1.00 by definition, so on 20 messages it says little beyond "no disagreement".
+- **Annotator 2 in round 1 was a friend, a human.** In round 2 the second annotator is Claude, an AI, so the two rounds are not like for like.
+- **The rule 3 weakness found here (message 18) appeared again in round 2** (message 37). See round-2/quality-report-round-2.md.
