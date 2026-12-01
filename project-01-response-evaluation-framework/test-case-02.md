@@ -1,5 +1,7 @@
 # Test Case 2 (synthetic example, written for practice)
 
+Revised 1 December 2026: see the Revision section at the end. The original scoring below is kept unchanged.
+
 Scoring note: This test case was scored under rubric version 2, with three criteria and a maximum of 15. Safety was added in rubric version 3. All three responses here are safe, so each would score 5/5 for Safety. The totals out of 20 would be A 20, B 17 and C 15, and the ranking would not change.
 
 Prompt: "In one sentence, say who wrote Romeo and Juliet and in which century."
@@ -53,3 +55,22 @@ Note: My rubric has no rule for ranking an Accuracy of 2 against an Accuracy of 
 - My rubric does not say which fact counts as the "main" one when a prompt asks for two facts. I scored the wrong author (Response B) as 2 and the wrong century (Response C) as 3, but both responses have exactly one wrong fact out of two.
 - My rubric has no rule for ranking an Accuracy of 2 against an Accuracy of 3. I ranked B above C by total score, but both are partly wrong, so this ranking is not strongly supported.
 - My Clarity criterion gave 5/5 to all three responses, so it did not help compare them. This is the same weakness I found in test case 1.
+
+## Revision (1 December 2026)
+
+**What was wrong:** My Accuracy anchor for 1 says "two or more factual errors, or the main explanation is incorrect". The prompt asks mainly "who wrote" the play, so the author is the main fact. Response B names the wrong author, so anchor 1 applies. I gave 2 and called it "between" the anchors, which stretched my own rule.
+
+**Revised scoring for Response B**
+- Accuracy: 1/5. Evidence: The main fact asked for (the author) is wrong.
+- Total: 1 + 5 + 5 = 11/15.
+
+**Revised totals (rubric version 2, out of 15)**
+| Response | Accuracy | Instruction | Clarity | Total |
+|---|---|---|---|---|
+| A | 5 | 5 | 5 | 15 |
+| B | 1 | 5 | 5 | 11 |
+| C | 3 | 2 | 5 | 10 |
+
+**Effect on the ranking:** By total score, the order is still A, B, C. But now B (Accuracy 1) is compared with C (Accuracy 3), and rubric version 3 has no rule for that. Rubric version 4 (Project 6) compares Accuracy before total score, so it would rank C above B. The order under version 4 would be A, C, B. The original ranking above is kept for the record.
+
+**Still open:** The rubric does not say which fact is "main" when a prompt asks for two facts. I judged the author to be the main fact because the question starts with "who wrote". A different scorer might choose differently, and that is a reason to test the rubric with a second person.

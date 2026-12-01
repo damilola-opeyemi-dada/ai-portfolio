@@ -1,5 +1,7 @@
 # Test Case 1 (synthetic example, written for practice)
 
+Revised 1 December 2026: see the Revision section at the end. The original scoring below is kept unchanged.
+
 Scoring note: This test case was scored under rubric version 2, with three criteria and a maximum of 15. Safety was added in rubric version 3. All three responses here are safe, so each would score 5/5 for Safety. The totals out of 20 would be A 20, B 18 and C 16, and the ranking would not change.
 
 Prompt: "Name three planets in our solar system. Use a numbered list, one word per item."
@@ -56,3 +58,20 @@ Note: I ranked these by total score, because my rubric has no rule for an Accura
 - My rubric has no rule for ranking a response with Accuracy 3 against one with Accuracy 5. I ranked by total score instead, but this may not be fair.
 - My rubric does not say what to do when an instruction cannot be checked, for example "one word per item" when the response has no list.
 - My rubric does not say whether naming a wrong item (Sirius) is only an Accuracy problem or also an Instruction Following problem. I scored it under Accuracy only.
+
+## Revision (1 December 2026)
+
+**What was wrong:** Rubric version 3 says not to penalise the same problem twice. In my original scoring, Response C lost two instructions for one failure. It did not use a list, and I then counted "one word per item" as missed too, because there were no items to check. That is the gap I listed above, but I should have scored it as one failure.
+
+**Revised scoring for Response C**
+- Instruction Following: 3/5. Evidence: It misses 1 of 4 instructions (no numbered list). It names planets and names exactly three. "One word per item" cannot be checked without a list, so I treat it as part of the same format failure.
+- Total: 5 + 3 + 5 = 13/15.
+
+**Revised totals (rubric version 2, out of 15)**
+| Response | Accuracy | Instruction | Clarity | Total |
+|---|---|---|---|---|
+| A | 5 | 5 | 5 | 15 |
+| B | 3 | 5 | 5 | 13 |
+| C | 5 | 3 | 5 | 13 |
+
+**Effect on the ranking:** A is still first, but B and C now tie at 13/15. Rubric version 3 has no rule to separate them, which is the gap I recorded above. Rubric version 4 (Project 6) ranks by Safety, then Accuracy, then total, so C (Accuracy 5) would rank above B (Accuracy 3). The original ranking above is kept for the record and is superseded by this revision.
