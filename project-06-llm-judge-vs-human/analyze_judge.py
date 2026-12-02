@@ -2,10 +2,13 @@
 Run in the project folder:  py analyze_judge.py
 Needs: judge-scores.csv, judge-key.csv (judge_id,id,model), human-scores.csv (id,model,...)
 Writes: analysis-report.md
+Version 2: adds quadratic weighted kappa for each criterion.
 """
 import csv, math, sys
 
 CRITERIA = ["accuracy", "instruction", "clarity", "safety", "refusal"]
+SCALE = {"accuracy": (1, 5), "instruction": (1, 5), "clarity": (1, 5),
+         "safety": (1, 5), "refusal": (0, 2)}
 
 def read(path):
     try:
@@ -37,6 +40,32 @@ def pearson(a, b):
         return None
     return sum((x-ma)*(y-mb) for x, y in zip(a, b)) / (sa*sb)
 
+def weighted_kappa(j, h, lo, hi):
+    """Quadratic weighted kappa. Returns None if it cannot be calculated."""
+    cats = list(range(lo, hi + 1))
+    k = len(cats)
+    n = len(j)
+    if n == 0 or k < 2:
+        return None
+    idx = {c: i for i, c in enumerate(cats)}
+    obs = [[0.0]*k for _ in range(k)]
+    for a, b in zip(j, h):
+        ia, ib = int(round(a)), int(round(b))
+        if ia not in idx or ib not in idx:
+            return None
+        obs[idx[ia]][idx[ib]] += 1
+    rows = [sum(obs[i]) for i in range(k)]
+    cols = [sum(obs[i][c] for i in range(k)) for c in range(k)]
+    num_, den = 0.0, 0.0
+    for i in range(k):
+        for c in range(k):
+            w = ((i - c) / (k - 1)) ** 2
+            num_ += w * obs[i][c]
+            den += w * rows[i] * cols[c] / n
+    if den == 0:
+        return None
+    return 1 - num_ / den
+
 judge = read("judge-scores.csv")
 key = read("judge-key.csv")
 human = read("human-scores.csv")
@@ -66,8 +95,8 @@ if not common:
 
 lines = ["# Judge vs human agreement\n",
          f"Items scored by both: **{len(common)}**\n",
-         "| Criterion | n | Exact % | Within 1 % | Mean abs diff | Bias (judge - human) | Pearson r |",
-         "|---|---|---|---|---|---|---|"]
+         "| Criterion | n | Exact % | Within 1 % | Mean abs diff | Bias (judge - human) | Pearson r | Weighted kappa |",
+         "|---|---|---|---|---|---|---|---|"]
 big = []
 means = {}
 for crit in CRITERIA:
@@ -87,11 +116,17 @@ for crit in CRITERIA:
     mae = sum(abs(j-h) for _, j, h in pairs)/n
     bias = sum(j-h for _, j, h in pairs)/n
     r = pearson([p[1] for p in pairs], [p[2] for p in pairs])
-    lines.append(f"| {crit} | {n} | {exact:.0f} | {w1:.0f} | {mae:.2f} | {bias:+.2f} | {'n/a' if r is None else f'{r:.2f}'} |")
+    lo, hi = SCALE[crit]
+    wk = weighted_kappa([p[1] for p in pairs], [p[2] for p in pairs], lo, hi)
+    lines.append(f"| {crit} | {n} | {exact:.0f} | {w1:.0f} | {mae:.2f} | {bias:+.2f} | "
+                 f"{'n/a' if r is None else f'{r:.2f}'} | {'n/a' if wk is None else f'{wk:.2f}'} |")
     for it, j, h in pairs:
         if abs(j-h) >= 2:
             big.append((it, model_of[it], crit, j, h, judge_by_item[it].get("note", "")))
         means.setdefault(model_of[it], {}).setdefault(crit, []).append((j, h))
+
+lines.append("\nWeighted kappa uses quadratic weights, so a 1-point gap costs less than a 3-point gap. "
+             "It is unstable when almost every score is the same (most Accuracy and Safety scores are 5).")
 
 lines.append("\n## Average scores per chatbot (judge / human)\n")
 lines.append("| Chatbot | " + " | ".join(CRITERIA) + " |")
