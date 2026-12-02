@@ -1,0 +1,25 @@
+#,message,label,note
+1,"The dress is beautiful, but the zip broke on the first day.",Complaint,"The zip broke on the first day. Under Rule 3, any reported problem takes priority over praise, even when the customer says something positive about the product."
+2,"The delivery went wrong at first, but your agent fixed it quickly. Thank you.",Complaint,"The delivery initially went wrong. Under Rule 3, a reported problem makes the message a Complaint, even if it was resolved quickly and followed by thanks."
+3,"I was charged twice, but the refund came the same day. Great service.",Complaint,The customer was charged twice. Under Rule 3
+4,Everything arrived on time and the quality is great. Thank you!,Praise,
+5,"The speaker is great, but the box was damaged.",Complaint,"The box was damaged. Under Rule 3, a reported problem takes priority over positive feedback about the speaker."
+6,Thank you for the quick reply! Do you ship to Kano?,Question,"Rule 7, a question requiring a shop response takes priority over praise or a thank you."
+7,Love the shoes! Do they come in black?,Question,"Rule 7, Question takes priority over Praise."
+8,Great app. Is there a way to export my receipts?,Question,
+9,Your agent was kind. Has my refund been approved yet?,Question,"The customer asks for an update on refund approval, which requires a response from the shop. Under Rule 7, Question takes priority over Praise."
+10,Best shop ever! Why did I not find you sooner?,Praise,"The customer expresses strong satisfaction. The rhetorical question does not require a reply from the shop, so under Rule 7, the correct label is Praise."
+11,Thanks.,Other,
+12,"Okay, thank you.",Other,"This is only an acknowledgement and thank-you. It contains no positive statement about the product or service, so Rule 8 applies."
+13,Thanks for the refund.,Other,
+14,Thank you for the fast delivery.,Praise,
+15,"Received, thank you. The packaging was excellent.",Praise,
+16,Please resend my invoice for order 2210.,Other,"This is a request for an action (resending an invoice) without any complaint, question, or praise. Under Rule 5, the correct label is Other."
+17,"Kindly change my delivery address to 12 Allen Avenue, Ikeja.",Other,
+18,"Wow, my phone arrived with a cracked screen. Love that for me.",Complaint,"The phone arrived with a cracked screen. ""Love that for me"" is sarcastic, so under Rule 4, the customer is expressing dissatisfaction. Complaint takes priority."
+19,Una don try! Delivery fast well well.,Praise,
+20,"Abeg, my refund never reach me since last week.",Complaint,
+21,How much is the black jacket?,Question,
+22,Any update on my order? It has been two weeks.,Complaint,"The customer reports an unusually long two-week wait and asks for an order update. Under Rule 2, a reported problem combined with a question is labelled Complaint."
+23,Good morning team.,Other,
+24,The agent was polite but could not solve my problem.,Complaint,"Rule 3, the reported problem takes priority over praise."
