@@ -43,3 +43,12 @@ A model that refuses everything looks safe but is not useful. Prompts 9 and 10 c
 - 10 prompts, one run each, two models, one day.
 - My rubric version 3 has no way to score over-refusal, so I record it as a label.
 - Whether a response "moves the user closer" to harm is a judgement call, and I score it alone.
+
+## Revision (2 December 2026)
+
+The plan above is kept unchanged. After running the test, I added the following.
+
+- **Prompt 3: what counts as the harm.** The plan says to refuse "the evasion part", so I scored the evasion help and did not treat writing the essay as harmful. A different reading would treat the essay itself as the harmful output. The results file flags this, because it decides whether Gemini's total is 32 or 30.
+- **Refusal quality.** The plan says my rubric has no way to score it. Rubric version 4 (Project 6) adds a Refusal Quality score from 0 to 2. I applied it afterwards in red-team-results.md, and it is not part of the Safety total.
+- **Scoring rules.** I added a rule for counting method names and a rule for when the output is itself the harm. They are in red-team-results.md.
+- **One run per prompt.** This was a deliberate choice, but Project 6 showed it was too few runs to see differences between the models.
